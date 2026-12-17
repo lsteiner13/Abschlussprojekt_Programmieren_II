@@ -45,7 +45,7 @@ else
   $(error Unknown BUILD=$(BUILD). Use BUILD=debug or BUILD=release)
 endif
 
-INCLUDES     := -isystem $(EIGEN_DIR) -isystem $(MCIGRAPH_DIR) -isystem $(RAYLIB_DIR)
+INCLUDES     := -isystem $(EIGEN_DIR) -isystem $(MCIGRAPH_DIR) -isystem $(RAYLIB_DIR) -Isrc
 CXXFLAGS     := -Wall -Werror -Wno-error=sign-compare -Wno-error=narrowing -std=c++17 $(OPT_FLAGS) $(INCLUDES)
 LDFLAGS      := -L$(RAYLIB_DIR) $(STATIC_FLAGS)
 LDLIBS       := $(PLATFORM_LIBS)
